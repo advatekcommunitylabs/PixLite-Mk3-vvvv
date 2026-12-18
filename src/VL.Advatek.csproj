@@ -4,7 +4,10 @@
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>0.1.0-preview.2</Version>
+    <Version>0.1.0-preview.3</Version>
+    <PackageId>VL.Advatek_PixLite_Mk3</PackageId>
+    <PackageTags>vvvv gamma PixLite Advatek SHOWTime</PackageTags>
+    <PackageProjectUrl>https://github.com/advatekcommunitylabs/PixLite-Mk3-vvvv</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/advatekcommunitylabs/PixLite-Mk3-vvvv</RepositoryUrl>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
@@ -15,7 +18,7 @@
     <PackageReference Include="VL.Core" Version="2026.8.0" />
     <None Include="../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../README.md" Pack="true" PackagePath="/" />
-    <None Include="../VL.Advatek.vl" Pack="true" PackagePath="/" />
+    <None Include="../VL.Advatek_PixLite_Mk3.vl" Pack="true" PackagePath="/" />
     <None Include="../help/*.vl" Pack="true" PackagePath="help/" />
   </ItemGroup>
 </Project>

@@ -22,6 +22,9 @@ public sealed class Status : IDisposable
     public string[] Fuses { get; private set; } = [];
     public string Error { get; private set; } = "";
 
+    public string PowerMonitoring { get; private set; } = "Unknown";
+    public int[] CurrentMilliamps { get; private set; } = [];
+
     public void Update(string address = "", bool enabled = false)
     {
         if (!enabled || selected != address)
@@ -52,6 +55,8 @@ public sealed class Status : IDisposable
         Health = snapshot?.Health ?? "";
         Fuses = snapshot?.Fuses ?? [];
         Error = snapshot?.Error ?? error;
+        PowerMonitoring = snapshot?.PowerMonitoring ?? "Unknown";
+        CurrentMilliamps = snapshot?.CurrentMilliamps ?? [];
     }
 
     private void Reset()

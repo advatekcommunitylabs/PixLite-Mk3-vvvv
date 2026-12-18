@@ -1,13 +1,12 @@
-# VL.Advatek 0.1.0-preview.2 | Test sheet
+# VL.Advatek_PixLite_Mk3 0.1.0-preview.3 | Test checklist
 
-Record Windows, gamma and firmware versions, controller model, the package checksum and any error text. Use a dedicated idle test controller with known output levels. Do not change account settings. No device credentials or site-specific media are included.
+Record gamma, Windows, controller firmware, package checksum and any error text. Use an idle controller with permission to operate it. Record mode, intensity, saved state and configuration before the test. Isolate outputs for scene tests.
 
-1. Extract the ZIP into a new folder. Verify the files against SHA256SUMS.txt. Open help/Gallery.vl with the local package source as described in README.md. All four nodes should resolve, polling should be off and the network fields should be empty.
-2. With no device connected, try an invalid IPv4 address. Expect an error and empty status fields. Disable polling.
-3. Choose the wired adapter and scan. Confirm the target is listed. Connect by its known address as a separate check. Confirm healthy status and compare fuse reporting with the controller. Do not induce a fault.
-4. With outputs safely isolated, recall a stored scene. Hold the trigger through several updates. Check a single acknowledgement, then verify playback and the exact filename against the controller.
-5. Release Recall. Select Go live. Check one acknowledgement and verify live mode with an empty Scene field.
-6. Try a missing filename on an idle bench. Expect an error. Confirm the actual mode. For network loss, isolate only the test client, verify old status is cleared and reconnect. No scene command should repeat.
-7. Restore the initial operating mode, output levels and any temporary test routing. Disable polling and confirm Online is false and the fields are clear.
-
-Record any unexpected behaviour with the step number. A controller status check does not establish optical output, fault handling on other models or live stream continuity.
+1. Verify the kit against SHA256SUMS.txt. Install into a fresh package cache. Open the HowTo example. Confirm the four nodes resolve, network fields are blank and polling is off. Check Help Browser discovery and F1 on each node.
+2. Enable polling with an empty address. Expect a clear error and no readings. Disable polling and confirm the error clears.
+3. Trigger Scan on the wired adapter. Check the results against the target. Connect by address and compare the displayed status with the controller.
+4. With one Status node, switch between powered and unpowered Mk3 devices and back. Expect readings to clear immediately. Compare current in mA and fuse states on powered hardware. Expect Unsupported and empty lists on signal-only devices. Confirm a failed read gives Unknown and an error. Do not induce physical faults.
+5. Recall an existing scene. Verify the filename, mode and a single acknowledgement per trigger. Check a missing filename on an isolated test setup. Confirm the actual mode after errors.
+6. Start a mapped external source before triggering Go live. Verify live mode, cleared scene and resumed frame rate. Record any visible interruption separately from controller telemetry.
+7. Interrupt only the client connection. Check stale values clear and recovery does not repeat a command. Restore the original mode, levels and routing, then disable polling and confirm all clients stop.
+8. Open a copy of a previous gallery after replacing only the package reference. Confirm all four nodes and existing links resolve. Do not load both packages together.

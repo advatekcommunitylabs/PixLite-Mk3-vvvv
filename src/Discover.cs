@@ -14,6 +14,7 @@ public sealed class Discover
     private Task<string[]>? scan;
     private bool previous;
     public string[] Addresses { get; private set; } = [];
+    public string Results { get; private set; } = "";
     public bool Busy => scan != null;
     public string Error { get; private set; } = "";
 
@@ -22,12 +23,16 @@ public sealed class Discover
         if (scan?.IsCompleted == true)
         {
             Addresses = scan.IsCompletedSuccessfully ? scan.Result : [];
+            Results = scan.IsCompletedSuccessfully
+                ? Addresses.Length == 0 ? "No controllers found" : string.Join(", ", Addresses)
+                : "";
             Error = scan.Exception?.GetBaseException().Message ?? "";
             scan = null;
         }
         if (trigger && !previous && !Busy)
         {
             Addresses = [];
+            Results = "";
             Error = "";
             scan = Scan(localAddress);
         }

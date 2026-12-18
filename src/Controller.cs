@@ -5,7 +5,8 @@ using System.Text.Json.Nodes;
 
 namespace Advatek;
 
-internal sealed record Snapshot(string Mode, string Scene, string Health, string[] Fuses, string Error);
+internal sealed record Snapshot(string Mode, string Scene, string Health, string[] Fuses, string Error,
+    string PowerMonitoring, int[] CurrentMilliamps);
 
 public sealed class Controller
 {
@@ -82,17 +83,32 @@ public sealed class Controller
         var scene = mode == "playback" && error == "" && (string?)file is { } path &&
                     path.EndsWith(".scn", StringComparison.OrdinalIgnoreCase) ? path : "";
         string[] fuses = [];
+        int[] current = [];
+        string monitoring = "Unknown";
         try
         {
-            var stats = await Request("statisticRead", new { path = new[] { "pixPwrOuts.fuseGood" } }).ConfigureAwait(false);
-            if (stats["statistic"]?["pixPwrOuts"]?["fuseGood"] is JsonArray values)
-                fuses = values.Select(x => (bool?)x switch { true => "Good", false => "Fault", _ => "Unknown" }).ToArray();
+            var stats = await Request("statisticRead", new { path = new[] { "pixPwrOuts" } }).ConfigureAwait(false);
+            // Only an explicit null means the controller has no powered pixel outputs.
+            if (stats["statistic"] is not JsonObject data || !data.TryGetPropertyValue("pixPwrOuts", out var power))
+                throw new InvalidDataException("Missing pixel power data.");
+            if (power == null) monitoring = "Unsupported";
+            else if (power is JsonObject)
+            {
+                if (power["fuseGood"] is JsonArray states && states.All(v => v == null || v.GetValueKind() is JsonValueKind.True or JsonValueKind.False))
+                    fuses = states.Select(v => (bool?)v switch { true => "Good", false => "Fault", _ => "Unknown" }).ToArray();
+                if (power["current"] is JsonArray values && values.All(v => v is JsonValue n && n.TryGetValue<int>(out var mA) && mA >= 0))
+                    current = values.Select(v => v!.GetValue<int>()).ToArray();
+                if (current.Length > 0 || fuses.Length > 0) monitoring = "Available";
+                if (current.Length == 0 || current.Length != fuses.Length)
+                    throw new InvalidDataException("Incomplete pixel power data.");
+            }
+            else throw new InvalidDataException("Invalid pixel power data.");
         }
         catch (Exception e) when (!stop.IsCancellationRequested)
         {
-            error = (error + " Fuse read: " + e.Message).Trim();
+            error = (error + " Power read: " + e.Message).Trim();
         }
-        return new(mode, scene, health, fuses, error);
+        return new(mode, scene, health, fuses, error, monitoring, current);
     }
 
     internal async Task Send(string? file)

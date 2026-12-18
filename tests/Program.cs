@@ -36,6 +36,8 @@ async Task Poll()
 await Poll();
 Check(status.Online && status.Mode == "live" && status.Scene == "" && status.Health == "Normal", status.Error);
 Check(status.Fuses.SequenceEqual(["Good", "Fault", "Unknown"]), "Per-port states");
+Check(status.PowerMonitoring == "Available" && status.CurrentMilliamps.SequenceEqual([0,180,250]), "Zero load is a reading");
+Check(fake.Requests.Last().Contains("pixPwrOuts"), "Whole power object");
 var play = new PlayScene();
 play.Update(status.Controller, "Idle.scn", true, out var busy, out _, out _);
 Check(busy, "Command started");
@@ -93,6 +95,7 @@ await Task.Delay(1050);
 await Poll();
 Check(status.Online && status.Mode == "live" && status.Error == "" && status.Fuses.Length == 0, "Reconnect without powered outputs");
 Check(fake.Requests.Count(x => x.Contains("modePlayback")) == 2, "No replay after recovery");
+Check(status.PowerMonitoring == "Unsupported" && status.CurrentMilliamps.Length == 0, "Explicit null power");
 var old = status.Controller;
 status.Update("not-an-address", true);
 Check(status.Controller == null && !status.Online && status.Error != "", "Invalid address must clear status");
@@ -101,6 +104,38 @@ live.Update(old, false, out _, out accepted, out error);
 Check(!accepted && error.Contains("offline"), "Old connection disabled");
 status.Update(address, false);
 Check(status.Controller == null && status.Error == "", "Disable");
+async Task Switch(string ip, string expected, int fuseCount, int currentCount, bool error = false)
+{
+    status.Update(ip, true);
+    Check(!status.Online && status.Fuses.Length == 0 && status.CurrentMilliamps.Length == 0 &&
+          status.PowerMonitoring == "Unknown", "Clear on switch");
+    for (int i = 0; i < 100 && !status.Online; i++)
+    {
+        await Task.Delay(10);
+        status.Update(ip, true);
+    }
+    Check(status.Online && status.PowerMonitoring == expected && status.Fuses.Length == fuseCount &&
+          status.CurrentMilliamps.Length == currentCount && (status.Error != "") == error, ip);
+}
+fake.Powered = true;
+await Switch(address, "Available", 3, 3);
+play.Update(status.Controller, "Idle.scn", true, out _, out _, out _);
+await Task.Delay(30);
+var plays = fake.Requests.Count(x => x.Contains("modePlayback"));
+fake.Powered = false;
+await Switch("192.0.2.16", "Unsupported", 0, 0);
+play.Update(status.Controller, "Idle.scn", true, out _, out _, out _);
+Check(fake.Requests.Count(x => x.Contains("modePlayback")) == plays, "Held trigger across controllers");
+fake.Powered = true;
+await Switch(address, "Available", 3, 3);
+fake.Statistics = new { };
+await Switch("192.0.2.5", "Unknown", 0, 0, true);
+fake.Statistics = new { pixPwrOuts = new { current = new object[] { 0, "invalid" }, fuseGood = new[] { true, false } } };
+await Switch("192.0.2.6", "Available", 2, 0, true);
+fake.Statistics = new { pixPwrOuts = new { current = new[] { 10 }, fuseGood = "invalid" } };
+await Switch("192.0.2.7", "Available", 0, 1, true);
+status.Update("", false);
+Check(status.PowerMonitoring == "Unknown" && status.CurrentMilliamps.Length == 0, "Clear on disable");
 Console.WriteLine("PASS: Discover, Status, PlayScene, Live. No devices contacted.");
 
 sealed class Device : HttpMessageHandler
@@ -109,6 +144,7 @@ sealed class Device : HttpMessageHandler
     public bool Offline, Reject, Protected;
     public int Family = 1349089331;
     public bool Missing;
+    public object? Statistics;
     public bool Powered = true;
     public bool Playing => playback;
     private bool playback;
@@ -132,7 +168,7 @@ sealed class Device : HttpMessageHandler
         if (resp == "modeLive") playback = false;
         object result = resp switch
         {
-            "statisticRead" => new { statistic = new { pixPwrOuts = Powered ? new { fuseGood = new bool?[] { true, false, null } } : null } },
+            "statisticRead" => new { statistic = Statistics ?? new { pixPwrOuts = Powered ? new { fuseGood = new bool?[] { true, false, null }, current = new[] { 0, 180, 250 } } : null } },
             "statusRead" or "modeLive" or "modePlayback" => new { status = new { mode = playback ? "playback" : "live",
                 status = "Normal", @params = new { file = "Idle.scn" } } },
             _ => throw new Exception("Unexpected operation")
