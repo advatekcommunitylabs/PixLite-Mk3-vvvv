@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns:p="property" xmlns:r="reflection" Id="T2eGpi9w0QjvIEoZKZpWfR" LanguageVersion="2026.8.0" Version="0.128">
+  <Patch Id="F7q0xjw1gNaxH6prIKJAOL">
+    <Canvas Id="NTLrU9jYUV0sk2XnWmZOsp" CanvasType="FullCategory"/>
+    <Node Id="Aaf95d98aa4ed4cf0a1529" Name="Application" Bounds="100,100">
+      <p:NodeReference>
+        <Choice Kind="ContainerDefinition" Name="Process"/>
+        <FullNameCategoryReference ID="Primitive"/>
+      </p:NodeReference>
+      <Patch Id="A2833461fb1844e2b8832c">
+        <Canvas CanvasType="Group" Id="Abba6bb8ea3b44855a4493"/>
+        <Patch Id="Ace4120788899420dba005" Name="Create"/>
+        <Patch Id="A7179e7c72c3b4492b5bdc" Name="Update"/>
+        <ProcessDefinition Id="A15e9a69d80b84b36a03c6">
+          <Fragment Id="A8ff5964a83b14f779b777" Patch="Ace4120788899420dba005" Enabled="true"/>
+          <Fragment Id="Ac28af3387b32451e9ba97" Patch="A7179e7c72c3b4492b5bdc" Enabled="true"/>
+        </ProcessDefinition>
+      </Patch>
+    </Node>
+  </Patch>
+  <NugetDependency Id="T7LmvEOi9c5i4Z9a92jBeP" Location="VL.CoreLib" Version="2026.8.0"/>
+  <PlatformDependency Id="PNmJ4qY2TSzzrjvqLK0T66" Location="./lib/net10.0/VL.Advatek.dll" IsForward="true"/>
+</Document>

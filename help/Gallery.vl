@@ -1,0 +1,219 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns:p="property" xmlns:r="reflection" Id="QT5lzjvcd9lT6EfY2hF93H" LanguageVersion="2026.8.0" Version="0.128">
+  <NugetDependency Id="XjdL9gE0rwagtSjQSX91cO" Location="VL.CoreLib" Version="2026.8.0"/>
+  <NugetDependency Id="JhyYoN7PV3n4hclVnYnEN7" Location="VL.Advatek" Version="0.1.0-preview.1"/>
+  <Patch Id="ZlszSppU6cqwCzKYKknOz6">
+    <Canvas Id="HKnJbvpEvFHaMs6lFpAq8h" DefaultCategory="Main" CanvasType="FullCategory"/>
+    <Node Id="QMKOFYCPsgAI4YVqw4uE5w" Name="Application" Bounds="100,100">
+      <p:NodeReference>
+        <Choice Kind="ContainerDefinition" Name="Process"/>
+        <FullNameCategoryReference ID="Primitive"/>
+      </p:NodeReference>
+      <Patch Id="EM7kFWVgJYby3FGwD4ulru">
+        <Canvas Id="UjKf5BfbL03HdRXXMHJ0i2" CanvasType="Group">
+          <Pad Id="AKtVBIwp6kjl7SSIsSV6Q6" Bounds="40,20,770,36" ShowValueBox="true" isIOBox="true" Value="PixLite Mk3   /   Gallery handover" Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">18</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="RXOlEP7ENJVTL9K6DrMZZT" Bounds="40,84,460,36" ShowValueBox="true" isIOBox="true" Value="01   Find a controller" Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">12</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="GSDBn31aun9e1Tts6ViVME" Bounds="395,84,460,36" ShowValueBox="true" isIOBox="true" Value="02   Enter its address and enable polling" Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">12</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="GJ74Hy2BQ23y2nG48fzD0d" Bounds="40,138,120,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Local IPv4">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="F3M3rK977nRdD7OgIOtNyZ" Bounds="175,190,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Scan">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Id="DXgf2MwpKgIpAKqjSfZFPB" Bounds="40,250,140,25">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true"/>
+              <Choice Kind="ProcessAppFlag" Name="Discover"/>
+            </p:NodeReference>
+            <Pin Id="QZrses4GFXznE2mHo2Fa5o" Name="Local Address" Kind="InputPin"/>
+            <Pin Id="SKPy0ucdfPhhjBbcSQayTs" Name="Trigger" Kind="InputPin"/>
+            <Pin Id="Rva9IVoUBGHvk35UERWzrV" Name="Addresses" Kind="OutputPin"/>
+            <Pin Id="HHANAxEIo5tLOnx6dW7SXr" Name="Busy" Kind="OutputPin"/>
+            <Pin Id="R3aD6otgMRdMaoZSU6K8QE" Name="Error" Kind="OutputPin"/>
+          </Node>
+          <Pad Id="MBFlQlMsD2imoWgpM2cNWL" Bounds="40,293,320,36" ShowValueBox="true" isIOBox="true" Value="Hover over Addresses to see the list." Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">10</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="SpaIuHXsQWnjT0lkglc4oq" Bounds="40,348,230,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scan error">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="JIVyKESXH4grhgrBZSmdqo" Bounds="395,138,120,20" ShowValueBox="true" isIOBox="true" Value="" Comment="PixLite IPv4">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="P9waj4Lmrt4Ex3cukzCdmM" Bounds="530,190,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Enabled">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Id="Hi4k212piHHU01zlN5CQN3" Bounds="395,250,140,25">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true"/>
+              <Choice Kind="ProcessAppFlag" Name="Status"/>
+            </p:NodeReference>
+            <Pin Id="BS0xi7gHeyKGpwVc0fq6wv" Name="Address" Kind="InputPin"/>
+            <Pin Id="DSkXJ48zUd4VfB0nFaZZiQ" Name="Enabled" Kind="InputPin"/>
+            <Pin Id="Q8WJQXfFSU4gmztnlUVTXX" Name="Controller" Kind="OutputPin"/>
+            <Pin Id="N9m6k5zJb4jV2cPreqIexE" Name="Online" Kind="OutputPin"/>
+            <Pin Id="AsmSb36neZURqbChmi6h5f" Name="Mode" Kind="OutputPin"/>
+            <Pin Id="S6XIVHLDwHCCPf2WCJrkeZ" Name="Scene" Kind="OutputPin"/>
+            <Pin Id="B2W9HXNFTXes4eFpNsq51y" Name="Health" Kind="OutputPin"/>
+            <Pin Id="Jlt5sRVTEnl9wNaB6OfswD" Name="Fuses" Kind="OutputPin"/>
+            <Pin Id="Wc6BQJ1ryElTeuMih12Zsz" Name="Error" Kind="OutputPin"/>
+          </Node>
+          <Pad Id="J26F5oIhlkS3gZl49ud0eb" Bounds="580,296,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Online">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="FRImwQOiPS7tErG5iIp0ie" Bounds="580,343,150,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Mode">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="ASjTfMul0QH3tihvtPiczo" Bounds="580,390,150,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scene">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="NboWB7cumnoSWcHejC9Id4" Bounds="580,437,150,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Health">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="UcE0rUzcmUFTY2z3XmXjNN" Bounds="580,484,280,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Error">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="ZOYQlZGv7HQDw3LfQwUdxI" Bounds="40,490,515,36" ShowValueBox="true" isIOBox="true" Value="03   Recall a stored scene or return to live input" Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">13</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="JLGhvwpvSjaa2mFE6tDtbm" Bounds="287,552,120,20" ShowValueBox="true" isIOBox="true" Value="Idle.scn" Comment="File">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="CQjnMcXJA2S8U1sbsR4jFV" Bounds="372,604,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Recall">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Id="VqucIzAugCEY4fE6GP5O4W" Bounds="240,675,140,25">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true"/>
+              <Choice Kind="ProcessAppFlag" Name="PlayScene"/>
+            </p:NodeReference>
+            <Pin Id="IMpplvl5nWPkhQ4iMTxXoe" Name="Controller" Kind="InputPin"/>
+            <Pin Id="HgTxSREuYRotQIYX9LWlDw" Name="Scene" Kind="InputPin"/>
+            <Pin Id="KheAcfbucpYc9EEHd85XlX" Name="Trigger" Kind="InputPin"/>
+            <Pin Id="S1buAv3PMta2KCmgX2j97C" Name="Busy" Kind="OutputPin"/>
+            <Pin Id="Ys7lcLWp3rNIBFL0OR8mBE" Name="Accepted" Kind="OutputPin"/>
+            <Pin Id="I4B3x7hXnPw3nmfWagmjmk" Name="Error" Kind="OutputPin"/>
+          </Node>
+          <Pad Id="YSmVbEsPXdTvJBfKohJm0f" Bounds="725,604,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Go live">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="ImmutableTypeFlag" Name="Boolean"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Node Id="QiZDhtQ65lvHem23g2jnjr" Bounds="590,675,140,25">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true"/>
+              <Choice Kind="ProcessAppFlag" Name="Live"/>
+            </p:NodeReference>
+            <Pin Id="M3sDuWJcJg3HrG7nZpNU1D" Name="Controller" Kind="InputPin"/>
+            <Pin Id="Jwn0oE6oIozte6nGLH25ra" Name="Trigger" Kind="InputPin"/>
+            <Pin Id="GAJ0in3kDGXU2ToAhv9IAi" Name="Busy" Kind="OutputPin"/>
+            <Pin Id="MFuEVBUFD4AkwcvHdMKGTn" Name="Accepted" Kind="OutputPin"/>
+            <Pin Id="LYi3Y3vYys9L0kqS97Vgna" Name="Error" Kind="OutputPin"/>
+          </Node>
+          <Pad Id="PwTgfjxgVUK1e73gvdRf4T" Bounds="240,747,245,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Error">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="SmkjRn6QhrcFOYNmm03aU4" Bounds="590,747,245,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Error">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+          </Pad>
+          <Pad Id="PmDuXT7TC8wP1ZvrTM6zde" Bounds="40,820,900,36" ShowValueBox="true" isIOBox="true" Value="Check Mode and Scene after each trigger. Live pixel data comes from VL.IO.ArtNet." Comment="">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String"/>
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">11</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+        </Canvas>
+        <Patch Id="GNN7eo2iqZuAWci6o4a3Wz" Name="Create"/>
+        <Patch Id="DSL9lUOJVAvouOh3dGdUty" Name="Update"/>
+        <ProcessDefinition Id="JbqGSlEdFsvnnmH1Z3ZJZ4">
+          <Fragment Id="Yeber8Qpe2oiXV4Cr1Gvzy" Patch="GNN7eo2iqZuAWci6o4a3Wz" Enabled="true"/>
+          <Fragment Id="S23WRQdQ75e3pf5YeF5nWX" Patch="DSL9lUOJVAvouOh3dGdUty" Enabled="true"/>
+        </ProcessDefinition>
+        <Link Id="QHSufbNyF46GUpVOF52VP7" Ids="GJ74Hy2BQ23y2nG48fzD0d,QZrses4GFXznE2mHo2Fa5o"/>
+        <Link Id="Od5uBB2atrvOlo7qG5Vhpk" Ids="F3M3rK977nRdD7OgIOtNyZ,SKPy0ucdfPhhjBbcSQayTs"/>
+        <Link Id="AvCaTVfBJref2glWTwS0hR" Ids="R3aD6otgMRdMaoZSU6K8QE,SpaIuHXsQWnjT0lkglc4oq"/>
+        <Link Id="ApKXzjowIC2VCUkRYzyDfP" Ids="JIVyKESXH4grhgrBZSmdqo,BS0xi7gHeyKGpwVc0fq6wv"/>
+        <Link Id="VYYF1EGgD16urCswaiQGnO" Ids="P9waj4Lmrt4Ex3cukzCdmM,DSkXJ48zUd4VfB0nFaZZiQ"/>
+        <Link Id="QMAYU1YYiUCNqz5x0CtBBO" Ids="N9m6k5zJb4jV2cPreqIexE,J26F5oIhlkS3gZl49ud0eb"/>
+        <Link Id="PmSiI6Z3vSyKvLP7DHtDvs" Ids="AsmSb36neZURqbChmi6h5f,FRImwQOiPS7tErG5iIp0ie"/>
+        <Link Id="RdaGpLwrGoLKdUIiZIQOj8" Ids="S6XIVHLDwHCCPf2WCJrkeZ,ASjTfMul0QH3tihvtPiczo"/>
+        <Link Id="McUGhpN5Eh22WrDWiiAAK1" Ids="B2W9HXNFTXes4eFpNsq51y,NboWB7cumnoSWcHejC9Id4"/>
+        <Link Id="Qe9T0aYDU1ogLo52TjUNvr" Ids="Wc6BQJ1ryElTeuMih12Zsz,UcE0rUzcmUFTY2z3XmXjNN"/>
+        <Link Id="BQENwuTXAByE9K9uOcLLYf" Ids="Q8WJQXfFSU4gmztnlUVTXX,IMpplvl5nWPkhQ4iMTxXoe"/>
+        <Link Id="EhBE2KF6FQF97uaMKmwQIX" Ids="JLGhvwpvSjaa2mFE6tDtbm,HgTxSREuYRotQIYX9LWlDw"/>
+        <Link Id="Qpjt5WHAoAWbfaTJ2XjqfZ" Ids="CQjnMcXJA2S8U1sbsR4jFV,KheAcfbucpYc9EEHd85XlX"/>
+        <Link Id="QQYmPUV1WrYfJTd0AoC459" Ids="Q8WJQXfFSU4gmztnlUVTXX,M3sDuWJcJg3HrG7nZpNU1D"/>
+        <Link Id="JfCRXEkiThKmy87rJSCp1w" Ids="YSmVbEsPXdTvJBfKohJm0f,Jwn0oE6oIozte6nGLH25ra"/>
+        <Link Id="Ej7w6RYfIhiV7vxNjhQGDC" Ids="I4B3x7hXnPw3nmfWagmjmk,PwTgfjxgVUK1e73gvdRf4T"/>
+        <Link Id="JVZHGHiPGHsNKFdHjIzIZI" Ids="LYi3Y3vYys9L0kqS97Vgna,SmkjRn6QhrcFOYNmm03aU4"/>
+      </Patch>
+    </Node>
+  </Patch>
+</Document>

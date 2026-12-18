@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.1.0-preview.1</Version>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>Advatek Community Labs</Authors>
+    <Description>PixLite Mk3 discovery, status and SHOWTime control for vvvv gamma.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="VL.Core" Version="2026.8.0" />
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <None Include="../VL.Advatek.vl" Pack="true" PackagePath="/" />
+    <None Include="../help/*.vl" Pack="true" PackagePath="help/" />
+  </ItemGroup>
+</Project>
