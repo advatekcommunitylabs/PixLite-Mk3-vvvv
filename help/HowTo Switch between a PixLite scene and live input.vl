@@ -11,7 +11,7 @@
       </p:NodeReference>
       <Patch Id="EM7kFWVgJYby3FGwD4ulru">
         <Canvas Id="UjKf5BfbL03HdRXXMHJ0i2" CanvasType="Group">
-          <Pad Id="AKtVBIwp6kjl7SSIsSV6Q6" Bounds="45,24,900,38" ShowValueBox="true" isIOBox="true" Value="PixLite Mk3    /    Scene and live playback" Comment="">
+          <Pad Id="AKtVBIwp6kjl7SSIsSV6Q6" Bounds="45,34,900,38" ShowValueBox="true" isIOBox="true" Value="PixLite Mk3    /    Scene and live playback" Comment="">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -64,7 +64,7 @@
             <Pin Id="R3aD6otgMRdMaoZSU6K8QE" Name="Error" Kind="OutputPin" />
             <Pin Id="A10dbd02033b94ce194d47" Kind="OutputPin" Name="Results" />
           </Node>
-          <Pad Id="MBFlQlMsD2imoWgpM2cNWL" Bounds="45,351,270,67" ShowValueBox="true" isIOBox="true" Value="Enter a result in Controller IPv4.&#10;If you know the address, skip the scan." Comment="">
+          <Pad Id="MBFlQlMsD2imoWgpM2cNWL" Bounds="45,363,270,67" ShowValueBox="true" isIOBox="true" Value="Enter a result in Controller IPv4.&#10;If you know the address, skip the scan." Comment="">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -73,7 +73,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="SpaIuHXsQWnjT0lkglc4oq" Bounds="45,308,200,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scan error">
+          <Pad Id="SpaIuHXsQWnjT0lkglc4oq" Bounds="290,256,88,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scan error">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -143,12 +143,12 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="JLGhvwpvSjaa2mFE6tDtbm" Bounds="290,508,104,20" ShowValueBox="true" isIOBox="true" Value="Idle.scn" Comment="Scene file">
+          <Pad Id="JLGhvwpvSjaa2mFE6tDtbm" Bounds="266,508,105,20" ShowValueBox="true" isIOBox="true" Value="Idle.scn" Comment="Scene file">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="CQjnMcXJA2S8U1sbsR4jFV" Bounds="405,551,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Recall">
+          <Pad Id="CQjnMcXJA2S8U1sbsR4jFV" Bounds="372,551,28,28" ShowValueBox="true" isIOBox="true" Value="False" Comment="Recall">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="ImmutableTypeFlag" Name="Boolean" />
             </p:TypeAnnotation>
@@ -156,7 +156,7 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Bang</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Id="VqucIzAugCEY4fE6GP5O4W" Bounds="165,615,245,25">
+          <Node Id="VqucIzAugCEY4fE6GP5O4W" Bounds="165,615,212,25">
             <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="PlayScene" />
@@ -177,7 +177,7 @@
               <p:buttonmode p:Assembly="VL.UI.Forms" p:Type="VL.HDE.PatchEditor.Editors.ButtonModeEnum">Bang</p:buttonmode>
             </p:ValueBoxSettings>
           </Pad>
-          <Node Id="QiZDhtQ65lvHem23g2jnjr" Bounds="485,615,315,25">
+          <Node Id="QiZDhtQ65lvHem23g2jnjr" Bounds="510,615,290,25">
             <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="Live" />
@@ -194,7 +194,7 @@
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="SmkjRn6QhrcFOYNmm03aU4" Bounds="485,668,300,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Error">
+          <Pad Id="SmkjRn6QhrcFOYNmm03aU4" Bounds="510,668,300,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Error">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
@@ -208,7 +208,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="A52285d60c29e4c499308b" Bounds="45,258,200,30" ShowValueBox="true" isIOBox="true" Value="" Comment="Found">
+          <Pad Id="A52285d60c29e4c499308b" Bounds="128,312,185,28" ShowValueBox="true" isIOBox="true" Value="" Comment="Found">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String" />
             </p:TypeAnnotation>
