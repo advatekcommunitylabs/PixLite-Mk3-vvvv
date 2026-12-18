@@ -2,7 +2,18 @@
 
 **0.1.0-preview.2** provides four nodes for PixLite Mk3 controllers. Use the [gallery patch](help/Gallery.vl) to recall a stored SHOWTime scene, switch to a live source and check which mode the controller reports. Send pixel data separately with VL.IO.ArtNet or another live source.
 
-## Open the example
+## What each node does
+
+| Node | Purpose |
+| --- | --- |
+| **Discover** | Finds PixLite Mk3 controllers on the selected network and lists their IP addresses. |
+| **Status** | Shows whether the controller is online, its mode, current scene, health and fuse states where available. |
+| **PlayScene** | Loops a SHOWTime scene stored on the controller’s microSD card. |
+| **Live** | Stops scene playback and switches the controller back to its live input. |
+
+Connect the **Controller** output of **Status** to both **PlayScene** and **Live**.
+
+## Install the preview
 
 Use vvvv gamma 8.0 on Windows with the .NET 10 SDK. The preview uses HTTP and PixLite API v1.9 on a trusted test network. It requires a controller already configured for password-free Operator access. Keep existing access controls in place.
 
