@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Document xmlns:p="property" xmlns:r="reflection" Id="QT5lzjvcd9lT6EfY2hF93H" LanguageVersion="2026.8.0" Version="0.128">
   <NugetDependency Id="XjdL9gE0rwagtSjQSX91cO" Location="VL.CoreLib" Version="2026.8.0"/>
-  <NugetDependency Id="JhyYoN7PV3n4hclVnYnEN7" Location="VL.Advatek" Version="0.1.0-preview.1"/>
+  <NugetDependency Id="JhyYoN7PV3n4hclVnYnEN7" Location="VL.Advatek" Version="0.1.0-preview.2"/>
   <Patch Id="ZlszSppU6cqwCzKYKknOz6">
     <Canvas Id="HKnJbvpEvFHaMs6lFpAq8h" DefaultCategory="Main" CanvasType="FullCategory"/>
     <Node Id="QMKOFYCPsgAI4YVqw4uE5w" Name="Application" Bounds="100,100">
@@ -59,7 +59,7 @@
             <Pin Id="HHANAxEIo5tLOnx6dW7SXr" Name="Busy" Kind="OutputPin"/>
             <Pin Id="R3aD6otgMRdMaoZSU6K8QE" Name="Error" Kind="OutputPin"/>
           </Node>
-          <Pad Id="MBFlQlMsD2imoWgpM2cNWL" Bounds="40,293,320,36" ShowValueBox="true" isIOBox="true" Value="Hover over Addresses to see the list." Comment="">
+          <Pad Id="MBFlQlMsD2imoWgpM2cNWL" Bounds="40,302,320,36" ShowValueBox="true" isIOBox="true" Value="Inspect the Addresses pin for results." Comment="">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>
@@ -108,7 +108,7 @@
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="ASjTfMul0QH3tihvtPiczo" Bounds="580,390,150,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scene">
+          <Pad Id="ASjTfMul0QH3tihvtPiczo" Bounds="580,390,285,20" ShowValueBox="true" isIOBox="true" Value="" Comment="Scene">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>
@@ -123,7 +123,7 @@
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>
           </Pad>
-          <Pad Id="ZOYQlZGv7HQDw3LfQwUdxI" Bounds="40,490,515,36" ShowValueBox="true" isIOBox="true" Value="03   Recall a stored scene or return to live input" Comment="">
+          <Pad Id="ZOYQlZGv7HQDw3LfQwUdxI" Bounds="40,490,207,72" ShowValueBox="true" isIOBox="true" Value="03   Control playback" Comment="">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>
@@ -132,7 +132,7 @@
               <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
             </p:ValueBoxSettings>
           </Pad>
-          <Pad Id="JLGhvwpvSjaa2mFE6tDtbm" Bounds="287,552,120,20" ShowValueBox="true" isIOBox="true" Value="Idle.scn" Comment="File">
+          <Pad Id="JLGhvwpvSjaa2mFE6tDtbm" Bounds="287,552,210,20" ShowValueBox="true" isIOBox="true" Value="Idle.scn" Comment="File">
             <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
               <Choice Kind="TypeFlag" Name="String"/>
             </p:TypeAnnotation>

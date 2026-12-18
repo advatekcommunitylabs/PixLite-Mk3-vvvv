@@ -3,13 +3,16 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>0.1.0-preview.1</Version>
+    <Version>0.1.0-preview.2</Version>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/advatekcommunitylabs/PixLite-Mk3-vvvv</RepositoryUrl>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <Authors>Advatek Community Labs</Authors>
     <Description>PixLite Mk3 discovery, status and SHOWTime control for vvvv gamma.</Description>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="VL.Core" Version="2026.8.0" />
+    <None Include="../LICENSE" Pack="true" PackagePath="/" />
     <None Include="../README.md" Pack="true" PackagePath="/" />
     <None Include="../VL.Advatek.vl" Pack="true" PackagePath="/" />
     <None Include="../help/*.vl" Pack="true" PackagePath="help/" />
