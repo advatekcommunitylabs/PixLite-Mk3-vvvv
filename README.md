@@ -2,6 +2,17 @@
 
 Use a PixLite Mk3 to loop a stored SHOWTime scene while a gallery is empty. When a visitor arrives, switch back to a live pixel stream from vvvv. VL.Advatek controls playback. Supply the live stream separately, for example with VL.IO.ArtNet.
 
+## What each node does
+
+| Node | Purpose |
+| --- | --- |
+| **Discover** | Finds PixLite Mk3 controllers on the selected network and lists their IP addresses. |
+| **Status** | Shows whether the controller is online, its mode, current scene, health and fuse states where available. |
+| **PlayScene** | Loops a SHOWTime scene stored on the controller’s microSD card. |
+| **Live** | Stops scene playback and switches the controller back to its live input. |
+
+Connect the **Controller** output of **Status** to both **PlayScene** and **Live**.
+
 ## Install the preview
 
 Use vvvv gamma 8.0 on Windows and the .NET 10 SDK. From the repository root, run:
