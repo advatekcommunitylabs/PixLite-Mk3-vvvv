@@ -1,4 +1,4 @@
-# VL.Advatek_PixLite_Mk3 0.1.0-preview.3 | Test checklist
+# VL.Advatek_PixLite_Mk3 0.1.0-preview.4 | Test checklist
 
 Record gamma, Windows, controller firmware, package checksum and any error text. Use an idle controller with permission to operate it. Record mode, intensity, saved state and configuration before the test. Isolate outputs for scene tests.
 

@@ -4,7 +4,7 @@
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <Version>0.1.0-preview.3</Version>
+    <Version>0.1.0-preview.4</Version>
     <PackageId>VL.Advatek_PixLite_Mk3</PackageId>
     <PackageTags>vvvv gamma PixLite Advatek SHOWTime</PackageTags>
     <PackageProjectUrl>https://github.com/advatekcommunitylabs/PixLite-Mk3-vvvv</PackageProjectUrl>

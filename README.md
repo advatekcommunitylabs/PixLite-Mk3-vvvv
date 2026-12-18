@@ -15,7 +15,7 @@ Control a PixLite Mk3 from vvvv gamma. Loop a stored SHOWTime scene, then switch
 
 Use vvvv gamma 8.0 on Windows with the .NET 10 SDK. This preview uses HTTP and PixLite API v1.9. Choose a trusted test network and a controller already set up for password-free Operator access. Keep existing security settings in place.
 
-1. Extract the preview ZIP or build the package below. Add the folder containing the .nupkg as a local NuGet source in gamma. Enable prerelease packages and install **VL.Advatek_PixLite_Mk3 0.1.0-preview.3**. The first restore may need NuGet access for dependencies.
+1. Extract the preview ZIP or build the package below. Add the folder containing the .nupkg as a local NuGet source in gamma. Enable prerelease packages and install **VL.Advatek_PixLite_Mk3 0.1.0-preview.4**. The first restore may need NuGet access for dependencies.
 2. Open [HowTo Switch between a PixLite scene and live input](help/HowTo%20Switch%20between%20a%20PixLite%20scene%20and%20live%20input.vl). Both addresses start blank. The four nodes are in the **Advatek** category.
 3. Enter the computer’s wired IPv4 address and trigger **Scan**. Enter one of the listed addresses in **Controller IPv4**. Skip the scan if you already know the address.
 4. Turn on **Poll status**. Check **Online**, **Mode** and **Health**. Confirm the controller is safe to operate before changing its outputs.
