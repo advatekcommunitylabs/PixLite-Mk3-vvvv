@@ -2,7 +2,7 @@
 
 Record gamma, Windows, controller firmware, package checksum and any error text. Use an idle controller with permission to operate it. Record mode, intensity, saved state and configuration before the test. Isolate outputs for scene tests.
 
-1. Verify the kit against SHA256SUMS.txt. Install into a fresh package cache. Open the HowTo example. Confirm the four nodes resolve, network fields are blank and polling is off. Check Help Browser discovery and F1 on each node.
+1. If using a preview kit with SHA256SUMS.txt, verify its checksums. Install into a fresh package cache. Open the HowTo example. Confirm the four nodes resolve, network fields are blank and polling is off. Check Help Browser discovery and F1 on each node.
 2. Enable polling with an empty address. Expect a clear error and no readings. Disable polling and confirm the error clears.
 3. Trigger Scan on the wired adapter. Check the results against the target. Connect by address and compare the displayed status with the controller.
 4. With one Status node, switch between powered and unpowered Mk3 devices and back. Expect readings to clear immediately. Compare current in mA and fuse states on powered hardware. Expect Unsupported and empty lists on signal-only devices. Confirm a failed read gives Unknown and an error. Do not induce physical faults.
