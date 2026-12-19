@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <Document xmlns:p="property" Id="QT5lzjvcd9lT6EfY2hF93H" LanguageVersion="2026.8.0" Version="0.128" xmlns:r="reflection">
   <NugetDependency Id="XjdL9gE0rwagtSjQSX91cO" Location="VL.CoreLib" Version="2026.8.0" />
-  <NugetDependency Id="JhyYoN7PV3n4hclVnYnEN7" Location="VL.Advatek_PixLite_Mk3" Version="0.1.0-preview.4" />
+  <NugetDependency Id="JhyYoN7PV3n4hclVnYnEN7" Location="VL.Advatek_PixLite_Mk3" Version="0.1.0-preview.5" />
   <Patch Id="ZlszSppU6cqwCzKYKknOz6">
     <Canvas Id="HKnJbvpEvFHaMs6lFpAq8h" DefaultCategory="Main" CanvasType="FullCategory" />
     <Node Id="QMKOFYCPsgAI4YVqw4uE5w" Name="Application" Bounds="100,100">
@@ -52,7 +52,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Id="DXgf2MwpKgIpAKqjSfZFPB" Bounds="45,211,248,25">
-            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek_PixLite_Mk3.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="Discover" />
             </p:NodeReference>
@@ -92,7 +92,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Id="Hi4k212piHHU01zlN5CQN3" Bounds="455,211,344,25">
-            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek_PixLite_Mk3.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="Status" />
             </p:NodeReference>
@@ -157,7 +157,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Id="VqucIzAugCEY4fE6GP5O4W" Bounds="165,615,212,25">
-            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek_PixLite_Mk3.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="PlayScene" />
             </p:NodeReference>
@@ -178,7 +178,7 @@
             </p:ValueBoxSettings>
           </Pad>
           <Node Id="QiZDhtQ65lvHem23g2jnjr" Bounds="510,615,290,25">
-            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek.dll">
+            <p:NodeReference LastCategoryFullName="Advatek" LastDependency="VL.Advatek_PixLite_Mk3.dll">
               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
               <Choice Kind="ProcessAppFlag" Name="Live" />
             </p:NodeReference>

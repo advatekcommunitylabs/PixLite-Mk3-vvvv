@@ -15,7 +15,7 @@ Control a PixLite Mk3 from vvvv gamma. Loop a stored SHOWTime scene, then switch
 
 Use vvvv gamma 8.0 on Windows with the .NET 10 SDK. This preview uses HTTP and PixLite API v1.9. Choose a trusted test network and a controller already set up for password-free Operator access. Keep existing security settings in place.
 
-1. If you downloaded the GitHub source ZIP, extract it first. [Build the package](#build-and-test), then add the artifacts folder as a local NuGet source in gamma. Enable prerelease packages and install **VL.Advatek_PixLite_Mk3 0.1.0-preview.4**. The first restore may need NuGet access for dependencies.
+1. If you downloaded the GitHub source ZIP, extract it first. [Build the package](#build-and-test), then add the artifacts folder as a local NuGet source in gamma. Enable prerelease packages and install **VL.Advatek_PixLite_Mk3 0.1.0-preview.5**. The first restore may need NuGet access for dependencies.
 2. Open [HowTo Switch between a PixLite scene and live input](help/HowTo%20Switch%20between%20a%20PixLite%20scene%20and%20live%20input.vl). Both addresses start blank. The four nodes are in the **Advatek** category.
 3. Enter the computer’s wired IPv4 address and trigger **Scan**. Enter one of the listed addresses in **Controller IPv4**. Skip the scan if you already know the address.
 4. Turn on **Poll status**. Check **Online**, **Mode** and **Health**. Confirm the controller is safe to operate before changing its outputs.
@@ -29,9 +29,9 @@ Each action starts on a rising edge and uses zero fade. Accepted pulses for one 
 
 **Unsupported** means the controller reports no powered pixel outputs. **Unknown** means there is no reliable reading yet. Check Online and Error. A failed power read leaves valid playback status available. These pins do not report remote receiver power.
 
-## Moving from VL.Advatek
+## Updating an earlier preview
 
-The package ID changed. Back up the patch, replace its VL.Advatek package reference with VL.Advatek_PixLite_Mk3 and reopen it. Use only one of these packages in a patch. The category, assembly and four node names are unchanged. Check existing links before enabling outputs.
+Back up the patch. Replace the previous package reference with VL.Advatek_PixLite_Mk3 0.1.0-preview.5 and reopen it. The DLL name changed in preview.5. If any nodes are unresolved, replace them from the Advatek category and reconnect their pins. Check all links before enabling outputs.
 
 ## Build and test
 
@@ -42,4 +42,4 @@ dotnet run --project tests -c Release
 dotnet pack src -c Release -o artifacts
 ~~~
 
-Use artifacts as the local package source. Follow the [test checklist](CHECKLIST.md) for editor and hardware checks. [Report an issue](https://github.com/advatekcommunitylabs/PixLite-Mk3-vvvv/issues).
+Use artifacts as the local package source. Follow the [test checklist](CHECKLIST.md) for editor and hardware checks. [Report an issue](https://github.com/advatekcommunitylabs/VL.Advatek_PixLite_Mk3/issues).

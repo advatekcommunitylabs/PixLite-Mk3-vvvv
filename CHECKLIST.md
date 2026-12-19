@@ -1,4 +1,4 @@
-# VL.Advatek_PixLite_Mk3 0.1.0-preview.4 | Test checklist
+# VL.Advatek_PixLite_Mk3 0.1.0-preview.5 | Test checklist
 
 Record gamma, Windows, controller firmware, package checksum and any error text. Use an idle controller with permission to operate it. Record mode, intensity, saved state and configuration before the test. Isolate outputs for scene tests.
 
@@ -9,4 +9,4 @@ Record gamma, Windows, controller firmware, package checksum and any error text.
 5. Recall an existing scene. Verify the filename, mode and a single acknowledgement per trigger. Check a missing filename on an isolated test setup. Confirm the actual mode after errors.
 6. Start a mapped external source before triggering Go live. Verify live mode, cleared scene and resumed frame rate. Record any visible interruption separately from controller telemetry.
 7. Interrupt only the client connection. Check stale values clear and recovery does not repeat a command. Restore the original mode, levels and routing, then disable polling and confirm all clients stop.
-8. Open a copy of a previous gallery after replacing only the package reference. Confirm all four nodes and existing links resolve. Do not load both packages together.
+8. Open a copy of a previous gallery after updating the package reference. Record any nodes that need reconnecting. Do not load both packages together.

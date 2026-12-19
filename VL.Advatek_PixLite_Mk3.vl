@@ -19,5 +19,5 @@
     </Node>
   </Patch>
   <NugetDependency Id="T7LmvEOi9c5i4Z9a92jBeP" Location="VL.CoreLib" Version="2026.8.0"/>
-  <PlatformDependency Id="PNmJ4qY2TSzzrjvqLK0T66" Location="./lib/net10.0/VL.Advatek.dll" IsForward="true"/>
+  <PlatformDependency Id="PNmJ4qY2TSzzrjvqLK0T66" Location="./lib/net10.0/VL.Advatek_PixLite_Mk3.dll" IsForward="true"/>
 </Document>
